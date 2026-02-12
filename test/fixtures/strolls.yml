@@ -1,0 +1,9 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  day: 2026-02-12 19:00:28
+  time: 1
+
+two:
+  day: 2026-02-12 19:00:28
+  time: 1
